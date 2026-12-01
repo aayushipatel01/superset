@@ -77,6 +77,17 @@
       "issues_filed": 5,
       "sessions_launched": 5,
       "prs_opened": 5
+    },
+    {
+      "run_id": "run-20261201T210210Z-c9e334",
+      "trigger_source": "scheduled",
+      "started_at": "2026-12-01T21:02:10Z",
+      "finished_at": "2026-12-01T21:07:16Z",
+      "status": "partial",
+      "findings_discovered": 5,
+      "issues_filed": 1,
+      "sessions_launched": 0,
+      "prs_opened": 0
     }
   ],
   "sessions": [
